@@ -3,5 +3,5 @@
   "private": true,
   "description": "Tests der Lovelace-Karte (jsdom)",
   "scripts": { "test": "node card.test.js" },
-  "devDependencies": { "jsdom": "^31.0.1" }
+  "devDependencies": { "jsdom": "^31.3.0" }
 }
